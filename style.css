@@ -1,0 +1,111 @@
+@font-face {
+  font-family: "iranSans";
+  src: url("./fonts/IRANSansWeb.ttf") format("truetype"),
+    url("./fonts/IRANSansWeb.woff") format("woff");
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  font-family: "iranSans";
+}
+
+body {
+  direction: rtl;
+}
+
+body .wrapper {
+  height: 100vh;
+  width: 100%;
+  background-image: linear-gradient(to bottom, #3949 0%, #1294 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+body .wrapper .slider {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  justify-content: center;
+}
+body .wrapper .slider .slide {
+  /* width: 300px;
+  height: 400px;
+  background-color: red; */
+  width: 70px;
+  border-radius: 10px;
+  position: relative;
+  transition: all 0.7s ease-in-out;
+  cursor: pointer;
+}
+
+body .wrapper .slider .slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+body .wrapper .slider .slide:nth-child(2),
+body .wrapper .slider .slide:nth-child(6) {
+  height: 300px;
+}
+
+body .wrapper .slider .slide:nth-child(1),
+body .wrapper .slider .slide:nth-child(7) {
+  height: 250px;
+}
+
+body .wrapper .slider .slide:nth-child(3),
+body .wrapper .slider .slide:nth-child(4),
+body .wrapper .slider .slide:nth-child(5) {
+  height: 350px;
+}
+
+body .wrapper .slider .slide .details {
+  position: absolute;
+  bottom: 43px;
+  right: 43px;
+  color: #fff;
+  opacity: 0;
+  visibility: hidden;
+}
+
+body .wrapper .slider .slide .details h2 {
+  font-size: 26px;
+}
+
+body .wrapper .slider .slide .details p {
+  font-size: 20px;
+}
+
+body .wrapper .slider .slide.active {
+  width: 400px;
+}
+
+body .wrapper .slider .slide.active .details {
+  transition: all 1.5s ease-in-out;
+  opacity: 1;
+  visibility: visible;
+}
+
+body .wrapper .slider .slide.active h1 {
+  opacity: 0;
+  visibility: hidden;
+}
+
+body .wrapper .slider .slide h1 {
+  transition: all 0.5s ease-in-out;
+  position: absolute;
+  bottom: 42%;
+  transform: rotate(90deg);
+  color: #fff;
+  width: 100px;
+  height: 70px;
+  opacity: 1;
+  visibility: visible;
+  white-space: nowrap;
+}
